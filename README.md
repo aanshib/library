@@ -209,8 +209,7 @@ The Digital Library Management System dashboard should open successfully.
 
 ## 🌟 Future Enhancements
 
-- User Authentication
-- Role-Based Access Control
+
 - Previous Year Paper PDF Upload
 - Charts and Analytics
 - Export Data to Excel/PDF
